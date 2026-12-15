@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101b2b">
+  <meta name="theme-color" content="#101b2b">\n  <meta property="og:title" content="MD RP – Winter Edition">\n  <meta property="og:description" content="Entdecke die MD-RP-Community und den Adventskalender mit 24 Überraschungen.">
   <meta name="description" content="MD RP – entdecke unsere Roleplay-Community, aktuelle Neuigkeiten und den weihnachtlichen Adventskalender.">
   <title>MD RP – Winter- & Weihnachtszeit</title>
   <link rel="icon" href="assets/md-rp-logo.svg" type="image/svg+xml">
@@ -38,7 +38,7 @@
         <div class="eyebrow"><i></i> MD RP · WINTER EVENT 2026</div>
         <p class="season-label">❄ Die schönste Zeit des Jahres ❄</p>
         <h1>FROHE<br><em>WEIHNACHTEN.</em></h1>
-        <p class="hero-copy">Der Winter ist bei MD RP angekommen! Entdecke unsere Community, schau bei den Neuigkeiten vorbei und öffne jeden Tag ein neues Türchen im Adventskalender.</p>
+        <p class="hero-copy">Willkommen in der MD-RP-Winterwelt. Entdecke unsere Community, aktuelle Neuigkeiten und 24 festliche Überraschungen im Adventskalender.</p>
         <div class="actions">
           <a class="btn gold" href="#advent">🎁 ADVENTSKALENDER ÖFFNEN</a>
           <a class="btn outline" href="https://discord.gg/g9mTwy3BN" target="_blank" rel="noopener">DISCORD BEITRETEN ↗</a>
@@ -46,7 +46,7 @@
         <div class="hero-tag"><span></span> GEMEINSAM DURCH DEN WINTER</div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="moon"></div><div class="tree tree-back">♠</div><div class="tree tree-front">♠</div>
+        <div class="moon"></div><div class="tree tree-back">♠</div><div class="tree tree-front">♠</div><div class="hero-lights">✦　✧　✦　✧　✦</div>
         <div class="hero-emblem"><img src="assets/md-rp-logo.svg" alt=""></div>
         <div class="snow-hill"></div>
       </div>
@@ -86,14 +86,20 @@
 
     <section class="advent-section" id="advent">
       <div class="advent-heading">
-        <div class="kicker">03 / DIE WEIHNACHTSÜBERRASCHUNG</div>
+        <div class="kicker">03 / DAS GROSSE MD-RP-WINTER-EVENT</div>
         <div class="garland" aria-hidden="true">✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦</div>
-        <h2>DER MD RP<br><em>ADVENTSKALENDER.</em></h2>
-        <p>24 Türchen. 24 kleine Überraschungen. Öffne jeden Tag das passende Türchen und entdecke einen winterlichen Gruß oder eine kleine Community-Challenge.</p>
-        <div class="calendar-status" id="calendarStatus" aria-live="polite">Der Kalender wird geladen …</div>
+        <p class="advent-overline">24 TAGE VOLLER ÜBERRASCHUNGEN</p>
+        <h2>ÖFFNE DEIN<br><em>WEIHNACHTSWUNDER.</em></h2>
+        <p>Jeden Tag wartet ein neues Türchen auf dich – mit kleinen Spielen, Rätseln, Community-Aufgaben und festlichen Überraschungen. Dein Kalender merkt sich, welche Türchen du bereits entdeckt hast.</p>
       </div>
+      <div class="advent-dashboard">
+        <div class="advent-progress-copy"><span>DEIN WINTER-FORTSCHRITT</span><strong id="progressLabel">0 / 24 ENTDECKT</strong></div>
+        <div class="progress-track" role="progressbar" aria-label="Geöffnete Adventskalender-Türchen" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="progressTrack"><span id="progressFill"></span></div>
+        <div class="advent-meta"><span id="calendarStatus" aria-live="polite">Der Kalender wird geladen …</span><span id="remainingLabel">24 Überraschungen warten</span></div>
+      </div>
+      <div class="calendar-tools"><span><i class="legend-open"></i> Entdeckt</span><span><i class="legend-today"></i> Heute</span><span><i class="legend-locked"></i> Noch verschlossen</span></div>
       <div class="calendar" id="calendar" aria-label="Adventskalender mit 24 Türchen"></div>
-      <p class="calendar-note">Die Türchen richten sich nach dem Datum in Deutschland. Vergangene Türchen bleiben geöffnet; zukünftige bleiben bis zu ihrem Tag verschlossen. 🎄</p>
+      <div class="advent-footer-note"><span>🎁</span><p><strong>Kleiner Tipp:</strong> Du kannst bereits freigeschaltete Türchen jederzeit erneut öffnen. Dein Fortschritt wird nur auf diesem Gerät gespeichert.</p></div>
     </section>
 
     <section class="update" id="updates">
